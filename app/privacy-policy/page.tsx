@@ -144,8 +144,8 @@ export default function PrivacyPolicyPage() {
               </div>
               <div>
                 <span>Email</span>
-                <a href="mailto:nooraddinaqel@yahoo.com">
-                  nooraddinaqel@yahoo.com
+                <a href="mailto:laviosoft@gmail.com">
+                  laviosoft@gmail.com
                 </a>
               </div>
               <div>
