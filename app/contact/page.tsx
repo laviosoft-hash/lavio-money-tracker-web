@@ -181,8 +181,8 @@ export default function ContactPage() {
               </div>
               <div>
                 <span>Email Address</span>
-                <a href="mailto:nooraddinaqel@yahoo.com">
-                  nooraddinaqel@yahoo.com
+                <a href="mailto:laviosoft@gmail.com">
+                  laviosoft@gmail.com
                 </a>
               </div>
             </div>
